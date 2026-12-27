@@ -10,4 +10,5 @@ Research Method: I conduct a monthly time-series analysis to identify whether th
 Through genre interaction determined are the various effects across types of movies, namely Romantic Comedy, Fantasy or Sci-Fi, Horror, War, and Crime Thriller.
 Each genre is represented with 20 films that more or less popular and heterogeneous.
 
-![Uploading Screenshot 2026-12-28 at 01.36.24.png…]()
+<img width="656" height="183" alt="Screenshot 2026-12-28 at 01 38 10" src="https://github.com/user-attachments/assets/406d405e-2797-4bcf-a6de-a532949e1060" />
+
