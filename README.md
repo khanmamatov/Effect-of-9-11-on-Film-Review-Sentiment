@@ -8,7 +8,7 @@ Data: Reviews are scraped off Internet Movie Database (IMDb) using Selenium. Sin
 
 Research Method: In R, I conduct a monthly time-series analysis.
 Through genre interaction determined are the various effects across types of movies, namely Romantic Comedy, Fantasy or Sci-Fi, Horror, Crime Thriller, and War.
-Each genre is represented with 20 films that more or less popular and heterogeneous.
+Each genre is embodied with 30 films that are more or less popular, representative, and heterogeneous.
 
 <img width="1024" height="286" alt="Screenshot 2026-12-28 at 01 43 30" src="https://github.com/user-attachments/assets/87b91005-7d70-4096-9d07-da371a6cf4b0" />
 
