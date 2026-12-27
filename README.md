@@ -1,4 +1,4 @@
-# Did 9-11 affect film review sentiment? Romcoms vs Spies
+# Did 9/11 affect film review sentiment: Romcoms vs Spies
 
 Research Question: Did 9/11 affect people's general sentiment toward comedy, crime, horror movies, etc. as reflected through IMDb reviews?
 
