@@ -1,8 +1,8 @@
-# Did 9/11 affect film review sentiment: Romcoms vs Spies
+# Did 9/11 affect film review sentiment? Romcoms vs Spies
 
 Research Question: Did 9/11 affect people's general sentiment toward comedy, crime, horror movies, etc. as reflected through IMDb reviews?
 
-Findings: Following 9/11, there was no significant change detected in review sentiment. However, reviews for crime movies (anxiety, espionage, etc.) indicated declining trend in comparison to romcom movies. 
+Findings: Following 9/11, there was no significant change detected in review sentiment. However, reviews for horror and crime movies (anxiety, espionage, etc.) showed significant declining trends in comparison to romcom movies.
 
 Data: Reviews are scraped off Internet Movie Database (IMDb) using Selenium. Since April 2026, IMDb has imposed restrictions to prevent bot-scraping, so the scraping code is outdated, and a different data collection approach might be warranted.
 
