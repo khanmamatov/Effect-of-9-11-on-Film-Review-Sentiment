@@ -1,12 +1,5 @@
 [post_9-11_stargazer.html](https://github.com/user-attachments/files/36907096/post_9-11_stargazer.html)
 
-<style>
-  table {
-    width: 50%;
-    margin: auto;
-  }
-</style>
-
 
 <table style="text-align:center"><caption><strong>The Impact of 9/11 on Film Review Sentiment</strong></caption>
 <tr><td colspan="3" style="border-bottom: 1px solid black"></td></tr><tr><td style="text-align:left"></td><td>Sentiment Score</td><td>Sentiment Score</td></tr>
